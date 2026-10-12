@@ -1,24 +1,26 @@
-# Product management portfolio
+# Jeremy Thomas — Product Management Portfolio
 
-A clean, responsive portfolio starter using an olive, taupe, chestnut, and cream palette. The project stories and personal details are sample content; replace them before sharing the portfolio publicly.
+A minimal, responsive portfolio in olive, taupe, chestnut, and cream. It includes three expandable case studies, a left-column profile, and interactive plant and matcha shelves.
 
-## Run it locally
-
-No build tools or package installation are required.
+## Run locally
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then open [http://localhost:8000](http://localhost:8000). Stop the server with `Ctrl+C`.
+Open [http://localhost:8000](http://localhost:8000). Stop the server with `Ctrl+C`. No build tools or package installation are required.
 
-## Make it yours
+## Edit content
 
-Edit `index.html` to update your name, headline, project stories, about section, email, and links. Update the color variables at the top of `styles.css` if you want to adjust the palette.
+- `index.html` — profile, experience, project case studies, and personal section labels
+- `script.js` — plant and matcha collections and their inline vector icons
+- `styles.css` — layout, color palette, hover states, and responsive design
 
-## Work from GitHub
+The plant and drink icons begin in grayscale. Hover, keyboard-focus, or tap them to reveal their labels and color. Update the plant and matcha lists in `script.js` to change the collections.
 
-The project is in [jeremygethomas/product-management-portfolio](https://github.com/jeremygethomas/product-management-portfolio). Clone it to a folder where you want to make and push future changes:
+## GitHub
+
+The source is in [jeremygethomas/product-management-portfolio](https://github.com/jeremygethomas/product-management-portfolio). Clone it to work from the GitHub history:
 
 ```bash
 git clone https://github.com/jeremygethomas/product-management-portfolio.git
@@ -26,10 +28,4 @@ cd product-management-portfolio
 python3 -m http.server 8000
 ```
 
-The repository is private. Sign in to GitHub or use GitHub Desktop when prompted for access. Before publishing the portfolio, replace all sample project stories, your name, and the placeholder contact email. You can enable GitHub Pages under **Settings → Pages** after choosing the visibility and publishing options you want.
-
-## Files
-
-- `index.html` — page content and project examples
-- `styles.css` — responsive layout, typography, and color palette
-- `script.js` — current year in the footer
+The repository is private. Before making it public or enabling public hosting, confirm that employer details and metrics are approved for external sharing. Financial estimates in the case studies are labeled as estimates, not realized results.
