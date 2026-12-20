@@ -25,6 +25,3 @@ I’m happy to connect about building and deploying useful AI products.
 - [Email Jeremy](mailto:jergethomas@gmail.com)
 - [LinkedIn](https://www.linkedin.com/in/jeremy-thomass/)
 
-## About this repository
-
-This is a lightweight static site built with HTML and CSS. The full website is in [index.html](index.html). Edit that file and commit your changes to the `main` branch; GitHub Pages will publish the update automatically.
