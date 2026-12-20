@@ -1,31 +1,17 @@
-# Jeremy Thomas — Product Management Portfolio
+# Jeremy Thomas Portfolio
 
-A minimal, responsive portfolio in olive, taupe, chestnut, and cream. It includes three expandable case studies, a left-column profile, and interactive plant and matcha shelves.
+This is a static portfolio site. The complete site is in `index.html`; it does not need a build step or package installation.
 
-## Run locally
+## GitHub Pages
 
-```bash
-python3 -m http.server 8000
-```
+After enabling GitHub Pages for the `main` branch and the repository root, this portfolio will be available at:
 
-Open [http://localhost:8000](http://localhost:8000). Stop the server with `Ctrl+C`. No build tools or package installation are required.
+`https://jeremygethomas.github.io/product-management-portfolio/`
 
-## Edit content
+In the repository settings, choose **Pages → Deploy from a branch → `main` → `/(root)`**. The repository must be public when using GitHub Free. The `.nojekyll` file tells Pages to serve the plain HTML site directly.
 
-- `index.html` — profile, experience, project case studies, and personal section labels
-- `script.js` — plant and matcha collections and their inline vector icons
-- `styles.css` — layout, color palette, hover states, and responsive design
+## Update the site
 
-The plant and drink icons begin in grayscale. Hover, keyboard-focus, or tap them to reveal their labels and color. Update the plant and matcha lists in `script.js` to change the collections.
+Edit `index.html`, then commit and push the change to `main`. GitHub Pages will publish it automatically.
 
-## GitHub
-
-The source is in [jeremygethomas/product-management-portfolio](https://github.com/jeremygethomas/product-management-portfolio). Clone it to work from the GitHub history:
-
-```bash
-git clone https://github.com/jeremygethomas/product-management-portfolio.git
-cd product-management-portfolio
-python3 -m http.server 8000
-```
-
-The repository is private. Before making it public or enabling public hosting, confirm that employer details and metrics are approved for external sharing. Financial estimates in the case studies are labeled as estimates, not realized results.
+The `netlify.toml` file is only needed if this site is also deployed through Netlify.
