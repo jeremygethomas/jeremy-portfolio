@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Jeremy Thomas JT portfolio icon">
+  <rect width="512" height="512" rx="92" fill="#843d2c"/>
+  <g fill="none" stroke="#f7f1e7" opacity=".15">
+    <circle cx="432" cy="82" r="154" stroke-width="2"/>
+    <circle cx="432" cy="82" r="198" stroke-width="28"/>
+    <circle cx="432" cy="82" r="250" stroke-width="28"/>
+  </g>
+  <text x="256" y="363" text-anchor="middle" fill="#f7f1e7" font-family="Georgia, serif" font-size="286" letter-spacing="-28">JT</text>
+</svg>
